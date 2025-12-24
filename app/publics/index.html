@@ -1,0 +1,2470 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Caprice Boutique - Mode et Accessoires</title>
+    <meta
+      name="description"
+      content="Boutique en ligne de sacs, chaussures et accessoires de mode"
+    />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="asset/css/index.css" />
+    <link rel="stylesheet" href="asset/css/animation.css" />
+    <link rel="stylesheet" href="asset/css/styles-popup.css" />
+    <link rel="stylesheet" href="asset/css/media@.css" />
+
+    <!-- External Libraries -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/boxicons@latest/css/boxicons.min.css"
+    />
+  </head>
+
+  <body>
+    <!-- ===== HEADER ===== -->
+    <header class="header">
+    <div class="top-nav">
+     <a href="#" class="header__logo">Caprice <span>Boutique</span></a>
+  
+  <form action="" class="search">
+    <input type="search" placeholder="Recherchez vos produits">
+    <label for="">Catégorie:</label>
+    <select name="toutes" id="nav-seclect">
+      <option value="">Toutes</option>
+      <option value="accessoires">Accessoires</option>
+      <option value="vetement">Vêtements</option>
+      <option value="chaussures">Chaussures</option>
+      <option value="sacs">Sacs</option>
+    </select>
+    <button type="submit"><i class='bx bx-search-alt-2'></i></button>
+  </form>
+  
+  <div class="cart__header">
+    <a href="../Controller/views/panel.php" class="icon__user">
+      <i class='bx bx-user-circle'></i>
+      <span class="user__infos">Votre compte</span>
+    </a>
+    <a href="../Controller/views/wishlist.php" class="icon__heart">
+     <i class='bx bx-heart'></i>
+      <span class="count__item">0</span>
+    </a>
+    <div class="icon__cart">
+      <i class='bx bx-cart-alt'></i>
+      <span class="count__item">0</span>
+    </div>
+  </div>
+</div>
+
+<nav class="links">
+  <div class="links-container">
+    <ul>
+      <li><a href="" class="active">Accueil</a></li>
+      <li><a href="../Controller/views/shop.php">Acheter</a></li>
+      <li><a href="#">Articles</a></li>
+      <li><a href="#">Blog</a></li>
+      <li><a href="../Controller/views/contact.php">Contacts</a></li>
+    </ul>
+    <div class="signup__login">
+      <a href="../Controller/views/login.php">Se connecter <i class='bx bxs-user'></i></a>
+      <a href="../Controller/views/register.php">S'inscrire <i class='bx bxs-user-plus'></i></a>
+    </div>
+    <div class="infos-contacts">
+      <i class='bx bxs-phone-call'></i>
+      <div>
+        <span>Ligne d'assistance</span>
+        <p class="number">+225 01 02 05 04 05</p>
+      </div>
+    </div>
+  </div>
+</nav>
+
+      <div class="header__actions">
+        <div class="nav__cart__icon" id="cart-toggle">
+          <i class="bx bx-cart-download"></i>
+        </div>
+        <div class="header__toggle" id="header-toggle">
+          <i class="bx bx-menu-alt-right"></i>
+        </div>
+      </div>
+
+      <!-- SIDEBAR MENU -->
+      <div class="sidebar" id="sidebar-menu">
+        <div class="sidebar_content bg_grid">
+          <div class="bars">
+            <a href="#" class="header__logo">
+              Caprice <br />
+              <span>Boutique</span>
+            </a>
+            <div class="bars__toggle">
+              <i class="bx bx-x" id="bars-close"></i>
+            </div>
+          </div>
+
+          <div class="side__menu">
+            <ul class="side__list">
+              <li class="nav__items">
+                <a href="#" class="nav__link">Home</a>
+              </li>
+              <li class="nav__items">
+                <a href="#" class="nav__link">Shop</a>
+              </li>
+              <li class="nav__items">
+                <a href="#" class="nav__link">Products</a>
+              </li>
+              <li class="nav__items">
+                <a href="#" class="nav__link">Blog</a>
+              </li>
+              <li class="nav__items">
+                <a href="#" class="nav__link">Contact</a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="button">
+            <a href="#" class="btn">Contact</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- ===== CART SIDEBAR ===== -->
+    <div class="cart__sidebar" id="cart-sidebar">
+      <div class="cart__content">
+        <!-- Cart Header -->
+        <div class="cart__header">
+          <a href="#" class="header__logo">
+            Caprice <br />
+            <span>Boutique</span>
+          </a>
+          <div class="cart__close">
+            <i class="bx bx-x" id="cart-close"></i>
+          </div>
+        </div>
+
+        <!-- Cart Items -->
+        <div class="cart__items">
+          <div class="cart__item">
+            <img src="asset/images/Escarpin1.png" alt="Escarpin Rouge" />
+            <div class="item__info">
+              <div class="item__details">
+                <h3>Escarpin Rouge</h3>
+                <span class="item__price">10.000 FCFA</span>
+              </div>
+              <i class="bx bx-x item__remove"></i>
+            </div>
+          </div>
+
+          <div class="cart__item">
+            <img src="asset/images/Sac_Main1.png" alt="Sac à Main" />
+            <div class="item__info">
+              <div class="item__details">
+                <h3>Sac à Main Élégant</h3>
+                <span class="item__price">15.000 FCFA</span>
+              </div>
+              <i class="bx bx-x item__remove"></i>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cart Footer -->
+        <div class="cart__footer">
+          <div class="cart__total">
+            <p>totals</p>
+            <p class="total__price">25.000 FCFA</p>
+          </div>
+          <div class="cart__buttons">
+            <a href="#" class="btn__cart__view">Voir le panier</a>
+            <a href="#" class="btn__cart__buy">Acheter maintenant</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== MOBILE BOTTOM NAV ===== -->
+    <nav class="nav">
+      <ul class="nav__list">
+        <li>
+          <a href="#" class="nav__link">
+            <i class="bx bx-store"></i>
+            <span>Boutique</span>
+          </a>
+        </li>
+        <li>
+          <a href="#" class="nav__link">
+            <i class="bx bx-search"></i>
+            <span>Recherche</span>
+          </a>
+        </li>
+        <li>
+          <a href="#" class="nav__link">
+            <i class="bx bx-heart"></i>
+            <span>Favoris</span>
+          </a>
+        </li>
+        <li>
+          <a href="#" class="nav__link">
+            <i class="bx bx-user"></i>
+            <span>Compte</span>
+          </a>
+        </li>
+        <li>
+          <a href="#" class="nav__link">
+            <i class="bx bx-menu"></i>
+            <span>Menu</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+
+    <!-- ===== HOME SECTION ===== -->
+ 
+<section class="home" id="home">
+  <div class="swiper home__swiper">
+    <div class="swiper-wrapper">
+      
+      <!-- Slide 1 - Escarpins -->
+      <div class="swiper-slide " style="background: url(asset/images/sliders/slide1.jpg);">
+        <div class="container">
+          <div class="home__content">
+            <div class="home-tag">
+              <i class='bx bx-purchase-tag-alt'></i>
+              <span>Collection 2026</span>
+            </div>
+            <h1 class="home__title">
+              Escarpins
+              <span>Élégants</span>
+            </h1>
+            <p class="home__description">
+              Offre exclusive -10% cette semaine. Découvrez notre collection premium d'escarpins.
+            </p>
+            <a href="shop.php" class="btn">
+              Acheter Maintenant
+              <i class='bx bx-right-arrow-alt'></i>
+            </a>
+          </div>
+          <div class="home__image">
+            <img src="asset/images/Escarpin1_.png" alt="Escarpins" class="home__img">
+          </div>
+        </div>
+      </div>
+      
+      <!-- Slide 2 - Ballerines -->
+      <div class="swiper-slide" style="background: url(asset/images/sliders/slide4.jpg);">
+        <div class="container">
+          <div class="home__content">
+            <div class="home-tag">
+              <i class='bx bx-star'></i>
+              <span>Nouveauté 2026</span>
+            </div>
+            <h1 class="home__title">
+              Ballerines
+              <span>Confort</span>
+            </h1>
+            <p class="home__description">
+              Offre exclusive -10% cette semaine. Style et confort pour toutes vos occasions.
+            </p>
+            <a href="shop.php" class="btn">
+              Acheter Maintenant
+              <i class='bx bx-right-arrow-alt'></i>
+            </a>
+          </div>
+          <div class="home__image">
+            <img src="asset/images/ballerines.png" alt="Ballerines" class="home__img">
+          </div>
+        </div>
+      </div>
+      
+      <!-- Slide 3 - Sacs à Main -->
+      <div class="swiper-slide" style="background: url(asset/images/bg1.jpg);">
+        <div class="container">
+          <div class="home__content">
+            <div class="home-tag">
+              <i class='bx bx-shopping-bag'></i>
+              <span>Tendance 2026</span>
+            </div>
+            <h1 class="home__title">
+              Sacs à Main
+              <span>Premium</span>
+            </h1>
+            <p class="home__description">
+              Offre exclusive -10% cette semaine. Sublimez votre style avec nos sacs élégants.
+            </p>
+            <a href="shop.php" class="btn">
+              Acheter Maintenant
+              <i class='bx bx-right-arrow-alt'></i>
+            </a>
+          </div>
+          <div class="home__image">
+            <img src="asset/images/Sac_Main1.png" alt="Sac à main" class="home__img">
+          </div>
+        </div>
+      </div>
+      
+    </div>
+    
+    <!-- Pagination -->
+    <div class="swiper-pagination"></div>
+  </div>
+</section>
+
+    <!-- ===== CATEGORIES SECTION ===== -->
+    <section class="feature">
+      <a href="#" class="box">
+        <div class="box_scale">
+          <img
+            src="asset/images/Sac_Main2.png"
+            alt="Sacs à main"
+            class="fea__image"
+          />
+        </div>
+        <h3>Sacs à Main</h3>
+        <span>20 produits</span>
+      </a>
+
+      <a href="#" class="box">
+        <div class="box_scale">
+          <img
+            src="asset/images/Escarpin1.png"
+            alt="Escarpins"
+            class="fea__image"
+          />
+        </div>
+        <h3>Escarpins</h3>
+        <span>15 produits</span>
+      </a>
+
+      <a href="#" class="box">
+        <div class="box_scale">
+          <img
+            src="asset/images/sandalle.png"
+            alt="Ballerines"
+            class="fea__image"
+          />
+        </div>
+        <h3>Ballerines</h3>
+        <span>18 produits</span>
+      </a>
+
+      <a href="#" class="box">
+        <div class="box_scale">
+          <img
+            src="asset/images/Escarpin 3.png"
+            alt="Accessoires"
+            class="fea__image"
+          />
+        </div>
+        <h3>Accessoires</h3>
+        <span>25 produits</span>
+      </a>
+
+      <a href="#" class="box">
+        <div class="box_scale">
+          <img
+            src="asset/images/Sac_Main1.png"
+            alt="Nouveautés"
+            class="fea__image"
+          />
+        </div>
+        <h3>Nouveautés</h3>
+        <span>12 produits</span>
+      </a>
+    </section>
+
+    <!-- ===== SERVICES SECTION ===== -->
+    <section class="feature-services">
+      <div class="fea__container">
+        <img src="asset/images/fea/truck.png" alt="Livraison gratuite" />
+        <div class="fe-infos">
+          <h3>Livraison possible</h3>
+          <span>Commandez tous vos articles</span>
+        </div>
+      </div>
+
+      <div class="fea__container">
+        <img src="asset/images/fea/return.png" alt="Retour gratuit" />
+        <div class="fe-infos">
+          <h3>Satisfait ou Remboursé</h3>
+          <span> remboursement Garantie</span>
+        </div>
+      </div>
+
+      <div class="fea__container">
+        <img src="asset/images/fea/discount.png" alt="Réductions" />
+        <div class="fe-infos">
+          <h3>Réductions</h3>
+          <span>Pour toute commande supérieure à 70.000 FCFA</span>
+        </div>
+      </div>
+
+      <div class="fea__container">
+        <img src="asset/images/fea/online-support.png" alt="Support client" />
+        <div class="fe-infos">
+          <h3>Assistance 24/7</h3>
+          <span>Contactez-nous 24 heures sur 24</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PRODUCT SECTION ===== -->
+ <section class="nav__product" id="nav-product">
+  <div class="product__header">
+    <h1 class="heading">Trending <span>Products</span></h1>
+    <div class="nav__product-head">
+      <a href="#" class="product__link active" data-filter="nouveautes">Nouveautés</a>
+      <a href="#" class="product__link" data-filter="featured">Featured</a>
+      <a href="#" class="product__link" data-filter="top-sellers">Top Sellers</a>
+    </div>
+  </div>
+
+  <div class="container__card">
+    <div class="card" data-category="nouveautes"
+         data-gallery='["asset/images/Sac_Main1.png", "asset/images/Sac_mai2.png", "asset/images/sac_main3.png", "asset/images/Sac_main4.png"]'>
+      <div class="card__icons">
+        <a href="#" class="icon__link"><i class="bx bx-cart"></i></a>
+        <a href="#" class="icon__link"><i class="bx bx-show"></i></a>
+        <a href="#" class="icon__link"><i class="bx bx-heart"></i></a>
+      </div>
+      <div class="card__status">Hot</div>
+      <div class="product__card-image">
+        <img src="asset/images/Sac_Main1.png" alt="Sac à main GUCCI" class="card__image" />
+      </div>
+      <div class="content">
+        <span class="brand">GUCCI</span>
+        <a href="#" class="description">
+          <p>Sac à Main Élégant Collection Premium 2026</p>
+        </a>
+        <div class="stars">
+          <i class="bx bxs-star"></i>
+          <i class="bx bxs-star"></i>
+          <i class="bx bxs-star"></i>
+          <i class="bx bxs-star"></i>
+          <i class="bx bxs-star-half"></i>
+        </div>
+        <div class="card__price">
+          <p class="old__price">12.000 FCFA</p>
+          <p class="new__price"><span>8.000</span> FCFA</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-category="featured"
+         data-gallery='["asset/images/Escarpin1_.png", "asset/images/Escarpin2.png", "asset/images/Escarpin3.png", "asset/images/Escarpin4.png"]'>
+      <div class="card__icons">
+        <a href="#" class="icon__link"><i class="bx bx-cart"></i></a>
+        <a href="#" class="icon__link"><i class="bx bx-show"></i></a>
+        <a href="#" class="icon__link"><i class="bx bx-heart"></i></a>
+      </div>
+      <div class="card__status new">Trending</div>
+      <div class="product__card-image">
+        <img src="asset/images/Escarpin1_.png" alt="Escarpins" class="card__image" />
+      </div>
+      <div class="content">
+        <span class="brand">PRADA</span>
+        <a href="#" class="description">
+          <p>Escarpins Rouge Élégants Talon Haut</p>
+        </a>
+        <div class="stars">
+          <i class="bx bxs-star"></i>
+          <i class="bx bxs-star"></i>
+          <i class="bx bxs-star"></i>
+          <i class="bx bxs-star"></i>
+          <i class="bx bx-star"></i>
+        </div>
+        <div class="card__price">
+          <p class="old__price">15.000 FCFA</p>
+          <p class="new__price"><span>10.000</span> FCFA</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-category="top-sellers"
+         data-gallery='["asset/images/ballerine5.jpg", "asset/images/pop_img/ballerine1.jpg", "asset/images/pop_img/ballerine2.jpg", "asset/images/pop_img/ballerine3.jpg"]'>
+      <div class="card__icons">
+        <a href="#" class="icon__link"><i class="bx bx-cart"></i></a>
+        <a href="#" class="icon__link"><i class="bx bx-show"></i></a>
+        <a href="#" class="icon__link"><i class="bx bx-heart"></i></a>
+      </div>
+      <div class="card__status sale">Sale</div>
+      <div class="product__card-image">
+        <img src="asset/images/ballerine5.jpg" alt="Ballerines" class="card__image" />
+      </div>
+      <div class="content">
+        <span class="brand">CHANEL</span>
+        <a href="#" class="description">
+          <p>Ballerines Confortables Style Classique</p>
+        </a>
+        <div class="stars">
+          <i class="bx bxs-star"></i>
+          <i class="bx bxs-star"></i>
+          <i class="bx bxs-star"></i>
+          <i class="bx bxs-star"></i>
+          <i class="bx bxs-star"></i>
+        </div>
+        <div class="card__price">
+          <p class="old__price">9.000 FCFA</p>
+          <p class="new__price"><span>6.000</span> FCFA</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-category="nouveautes"
+         data-gallery='["asset/images/Sac à Dos.png", "asset/images/Sac à Dos2.png", "asset/images/Sac à Dos3.png", "asset/images/Sac à Dos1.png"]'>
+      <div class="card__icons">
+        <a href="#" class="icon__link"><i class="bx bx-cart"></i></a>
+        <a href="#" class="icon__link"><i class="bx bx-show"></i></a>
+        <a href="#" class="icon__link"><i class="bx bx-heart"></i></a>
+      </div>
+      <div class="product__card-image">
+        <img src="asset/images/Sac à Dos.png" alt="Sac à dos" class="card__image" />
+      </div>
+      <div class="content">
+        <span class="brand">LOUIS VUITTON</span>
+        <a href="#" class="description">
+          <p>Sac à Dos Urbain Moderne Collection 2026</p>
+        </a>
+        <div class="stars">
+          <i class="bx bxs-star"></i>
+          <i class="bx bxs-star"></i>
+          <i class="bx bxs-star"></i>
+          <i class="bx bxs-star"></i>
+          <i class="bx bx-star"></i>
+        </div>
+        <div class="card__price">
+          <p class="old__price">20.000 FCFA</p>
+          <p class="new__price"><span>16.000</span> FCFA</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-category="featured"
+         data-gallery='["asset/images/Sac-main.png", "asset/images/Sac-main3.png", "asset/images/Sac-main2.png", "asset/images/Sac-main1.png"]'>
+      <div class="card__icons">
+        <a href="#" class="icon__link"><i class="bx bx-cart"></i></a>
+        <a href="#" class="icon__link"><i class="bx bx-show"></i></a>
+        <a href="#" class="icon__link"><i class="bx bx-heart"></i></a>
+      </div>
+      <div class="card__status new">Trending</div>
+      <div class="product__card-image">
+        <img src="asset/images/Sac-main.png" alt="Escarpins" class="card__image" />
+      </div>
+      <div class="content">
+        <span class="brand">LUIS</span>
+        <a href="#" class="description">
+          <p>Sac à main élégant et tendance pour femmes</p>
+        </a>
+        <div class="stars">
+          <i class="bx bxs-star"></i>
+          <i class="bx bxs-star"></i>
+          <i class="bx bxs-star"></i>
+          <i class="bx bxs-star"></i>
+          <i class="bx bx-star"></i>
+        </div>
+        <div class="card__price">
+          <p class="old__price">15.000 FCFA</p>
+          <p class="new__price"><span>10.000</span> FCFA</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-category="top-sellers"
+         data-gallery='["asset/images/plate.png", "asset/images/Plate1.png" , "asset/images/Plate2.png" , "asset/images/Plate3.png" ]'>
+      <div class="card__icons">
+        <a href="#" class="icon__link"><i class="bx bx-cart"></i></a>
+        <a href="#" class="icon__link"><i class="bx bx-show"></i></a>
+        <a href="#" class="icon__link"><i class="bx bx-heart"></i></a>
+      </div>
+      <div class="product__card-image">
+        <img src="asset/images/Plate.png" alt="Escarpins" class="card__image" />
+      </div>
+      <div class="content">
+        <span class="brand">Sas</span>
+        <a href="#" class="description">
+          <p>Chaussures-plate</p>
+        </a>
+        <div class="stars">
+          <i class="bx bxs-star"></i>
+          <i class="bx bxs-star"></i>
+          <i class="bx bxs-star"></i>
+          <i class="bx bxs-star"></i>
+          <i class="bx bx-star"></i>
+        </div>
+        <div class="card__price">
+          <p class="old__price">15.000 FCFA</p>
+          <p class="new__price"><span>10.000</span> FCFA</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-category="nouveautes"
+         data-gallery='["asset/images/Mi-Escapin.png", "asset/images/Mi-Escapin1.png", "asset/images/Mi-Escapin2.png", "asset/images/Mi-Escapin3.png"]'>
+      <div class="card__icons">
+        <a href="#" class="icon__link"><i class="bx bx-cart"></i></a>
+        <a href="#" class="icon__link"><i class="bx bx-show"></i></a>
+        <a href="#" class="icon__link"><i class="bx bx-heart"></i></a>
+      </div>
+      <div class="card__status sale">Sale</div>
+      <div class="product__card-image">
+        <img src="asset/images/Mi-Escapin.png" alt="Escarpins" class="card__image" />
+      </div>
+      <div class="content">
+        <span class="brand">twins</span>
+        <a href="#" class="description">
+          <p>Mi-Escarpins Élégants</p>
+        </a>
+        <div class="stars">
+          <i class="bx bxs-star"></i>
+          <i class="bx bxs-star"></i>
+          <i class="bx bxs-star"></i>
+          <i class="bx bxs-star"></i>
+          <i class="bx bx-star"></i>
+        </div>
+        <div class="card__price">
+          <p class="old__price">15.000 FCFA</p>
+          <p class="new__price"><span>10.000</span> FCFA</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-category="featured"
+         data-gallery='["asset/images/sandalles.png", "asset/images/sandalles1.png", "asset/images/sandalles2.png", "asset/images/sandalles2.png"]'>
+      <div class="card__icons">
+        <a href="#" class="icon__link"><i class="bx bx-cart"></i></a>
+        <a href="#" class="icon__link"><i class="bx bx-show"></i></a>
+        <a href="#" class="icon__link"><i class="bx bx-heart"></i></a>
+      </div>
+      <div class="card__status">Hot</div>
+      <div class="product__card-image">
+        <img src="asset/images/sandalles.png" alt="Escarpins" class="card__image" />
+      </div>
+      <div class="content">
+        <span class="brand">Origin</span>
+        <a href="#" class="description">
+          <p>sandalle de plage stylé</p>
+        </a>
+        <div class="stars">
+          <i class="bx bxs-star"></i>
+          <i class="bx bxs-star"></i>
+          <i class="bx bxs-star"></i>
+          <i class="bx bxs-star"></i>
+          <i class="bx bx-star"></i>
+        </div>
+        <div class="card__price">
+          <p class="old__price">8.000 FCFA</p>
+          <p class="new__price"><span>12.000</span> FCFA</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <!-- ===== BANNER SECTION ===== -->
+
+    <section class="nav__banner" id="nav-banner">
+      <div class="banner__content">
+        <!-- Grande Box (70%) -->
+        <div class="banner__box banner__box--large">
+          <div class="banner-text">
+            <span>Sale 20% off all store</span>
+            <p>Collection Exclusive Sacs 2026</p>
+            <a href="#">
+              Shop Now
+              <i class="bx bx-right-arrow-alt"></i>
+            </a>
+          </div>
+          <div class="banner__image">
+            <img src="asset/images/banner/bannerS1.png" alt="Banner 1" />
+          </div>
+        </div>
+
+        <!-- Petite Box (30%) -->
+        <div class="banner__box banner__box--small">
+          <div class="banner-text">
+            <span>Sale 20% off</span>
+            <p>Nouveautés Chaussures</p>
+            <a href="#">
+              Shop Now
+              <i class="bx bx-right-arrow-alt"></i>
+            </a>
+          </div>
+          <div class="banner__image">
+            <img src="asset/images/banner/bannerS2.png" alt="Banner 2" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="product2" id="nav-product2">
+      <div class="product__header">
+        <h1 class="heading"><span>Offre</span> du jour</h1>
+        <div class="nav__product-head">
+          <a href="#" class="product2__link">Voir toutes les offres</a>
+        </div>
+      </div>
+
+      <div class="swiper swiper-card">
+        <div class="swiper-wrapper">
+          <!-- Card 1 -->
+          <div class="swiper-slide">
+            <div class="card" data-category="nouveautes"data-gallery='["asset/images/Escarpin1.png", "asset/images/Escarpin 3.png", "asset/images/sandalle.png", "asset/images/balerines3.png"]'>
+              <div class="card__icons">
+                <a href="#" class="icon__link"><i class="bx bx-show"></i></a>
+                <a href="#" class="icon__link"><i class="bx bx-heart"></i></a>
+              </div>
+
+              <div class="card-down">
+                <a href="#" class="icon__link" title="Ajouter au panier">
+                  <i class="bx bx-cart"></i>
+                  <span>Ajouter au panier</span>
+                </a>
+              </div>
+
+              <div class="card__status">Hot</div>
+
+              <div class="product__card-image">
+                <img
+                  src="asset/images/Sac_Main1.png"
+                  alt="Sac à main GUCCI"
+                  class="card__image"
+                />
+              </div>
+
+              <div class="content">
+                <span class="brand">GUCCI</span>
+                <a href="#" class="description">
+                  <p>Sac à Main Élégant Collection Premium 2026</p>
+                </a>
+                <div class="stars">
+                  <i class="bx bxs-star"></i>
+                  <i class="bx bxs-star"></i>
+                  <i class="bx bxs-star"></i>
+                  <i class="bx bxs-star"></i>
+                  <i class="bx bxs-star-half"></i>
+                  <span class="rating__count">(10 avis)</span>
+                </div>
+                <div class="card__price">
+                  <p class="old__price">12.000 FCFA</p>
+                  <p class="new__price"><span>8.000</span> FCFA</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Card 2 -->
+          <div class="swiper-slide">
+            <div class="card" data-category="featured"data-gallery='["asset/images/Escarpin1.png", "asset/images/Escarpin 3.png", "asset/images/sandalle.png", "asset/images/balerines3.png"]'>
+              <div class="card__icons">
+                <a href="#" class="icon__link"><i class="bx bx-show"></i></a>
+                <a href="#" class="icon__link"><i class="bx bx-heart"></i></a>
+              </div>
+
+              <div class="card-down">
+                <a href="#" class="icon__link" title="Ajouter au panier">
+                  <i class="bx bx-cart"></i>
+                  <span>Ajouter au panier</span>
+                </a>
+              </div>
+
+              <div class="card__status new">New</div>
+
+              <div class="product__card-image">
+                <img
+                  src="asset/images/Escarpin1.png"
+                  alt="Escarpins"
+                  class="card__image"
+                />
+              </div>
+
+              <div class="content">
+                <span class="brand">PRADA</span>
+                <a href="#" class="description">
+                  <p>Escarpins Rouge Élégants Talon Haut</p>
+                </a>
+                <div class="stars">
+                  <i class="bx bxs-star"></i>
+                  <i class="bx bxs-star"></i>
+                  <i class="bx bxs-star"></i>
+                  <i class="bx bxs-star"></i>
+                  <i class="bx bx-star"></i>
+                  <span class="rating__count">(8 avis)</span>
+                </div>
+                <div class="card__price">
+                  <p class="old__price">15.000 FCFA</p>
+                  <p class="new__price"><span>10.000</span> FCFA</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="swiper-slide">
+            <div class="card" data-category="top-sellers" data-gallery='["asset/images/Escarpin1.png", "asset/images/Escarpin 3.png", "asset/images/sandalle.png", "asset/images/balerines3.png"]'>
+              <div class="card__icons">
+                <a href="#" class="icon__link"><i class="bx bx-show"></i></a>
+                <a href="#" class="icon__link"><i class="bx bx-heart"></i></a>
+              </div>
+
+              <div class="card-down">
+                <a href="#" class="icon__link" title="Ajouter au panier">
+                  <i class="bx bx-cart"></i>
+                  <span>Ajouter au panier</span>
+                </a>
+              </div>
+
+              <div class="card__status sale">Sale</div>
+
+              <div class="product__card-image">
+                <img
+                  src="asset/images/balerines3.png"
+                  alt="Ballerines"
+                  class="card__image"
+                />
+              </div>
+
+              <div class="content">
+                <span class="brand">CHANEL</span>
+                <a href="#" class="description">
+                  <p>Ballerines Confortables Style Classique</p>
+                </a>
+                <div class="stars">
+                  <i class="bx bxs-star"></i>
+                  <i class="bx bxs-star"></i>
+                  <i class="bx bxs-star"></i>
+                  <i class="bx bxs-star"></i>
+                  <i class="bx bxs-star"></i>
+                  <span class="rating__count">(12 avis)</span>
+                </div>
+                <div class="card__price">
+                  <p class="old__price">9.000 FCFA</p>
+                  <p class="new__price"><span>6.000</span> FCFA</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Card 4 -->
+          <div class="swiper-slide">
+            <div class="card" data-category="top-sellers"data-gallery='["asset/images/Escarpin1.png", "asset/images/Escarpin 3.png", "asset/images/sandalle.png", "asset/images/balerines3.png"]'>
+              <div class="card__icons">
+                <a href="#" class="icon__link"><i class="bx bx-show"></i></a>
+                <a href="#" class="icon__link"><i class="bx bx-heart"></i></a>
+              </div>
+
+              <div class="card-down">
+                <a href="#" class="icon__link" title="Ajouter au panier">
+                  <i class="bx bx-cart"></i>
+                  <span>Ajouter au panier</span>
+                </a>
+              </div>
+
+              <div class="card__status sale">Sale</div>
+
+              <div class="product__card-image">
+                <img
+                  src="asset/images/balerines3.png"
+                  alt="Ballerines"
+                  class="card__image"
+                />
+              </div>
+
+              <div class="content">
+                <span class="brand">CHANEL</span>
+                <a href="#" class="description">
+                  <p>Ballerines Confortables Style Classique</p>
+                </a>
+                <div class="stars">
+                  <i class="bx bxs-star"></i>
+                  <i class="bx bxs-star"></i>
+                  <i class="bx bxs-star"></i>
+                  <i class="bx bxs-star"></i>
+                  <i class="bx bxs-star"></i>
+                  <span class="rating__count">(12 avis)</span>
+                </div>
+                <div class="card__price">
+                  <p class="old__price">9.000 FCFA</p>
+                  <p class="new__price"><span>6.000</span> FCFA</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Card 5 -->
+          <div class="swiper-slide">
+            <div class="card" data-category="top-sellers"data-gallery='["asset/images/Escarpin1.png", "asset/images/Escarpin 3.png", "asset/images/sandalle.png", "asset/images/balerines3.png"]'>
+              <div class="card__icons">
+                <a href="#" class="icon__link"><i class="bx bx-show"></i></a>
+                <a href="#" class="icon__link"><i class="bx bx-heart"></i></a>
+              </div>
+
+              <div class="card-down">
+                <a href="#" class="icon__link" title="Ajouter au panier">
+                  <i class="bx bx-cart"></i>
+                  <span>Ajouter au panier</span>
+                </a>
+              </div>
+
+              <div class="card__status sale">Sale</div>
+
+              <div class="product__card-image">
+                <img
+                  src="asset/images/balerines3.png"
+                  alt="Ballerines"
+                  class="card__image"
+                />
+              </div>
+
+              <div class="content">
+                <span class="brand">CHANEL</span>
+                <a href="#" class="description">
+                  <p>Ballerines Confortables Style Classique</p>
+                </a>
+                <div class="stars">
+                  <i class="bx bxs-star"></i>
+                  <i class="bx bxs-star"></i>
+                  <i class="bx bxs-star"></i>
+                  <i class="bx bxs-star"></i>
+                  <i class="bx bxs-star"></i>
+                  <span class="rating__count">(12 avis)</span>
+                </div>
+                <div class="card__price">
+                  <p class="old__price">9.000 FCFA</p>
+                  <p class="new__price"><span>6.000</span> FCFA</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Pagination (Option recommandée: sans "s") -->
+        <div class="swiper-pagination"></div>
+      </div>
+    </section>
+
+    <section class="product__plus" id="product-plus">
+      <!-- Section Gauche (25%) -->
+      <div class="sect-left">
+        <!-- Texte et liens -->
+        <div class="left-text">
+          <h2>Plus <br />d'accessoires</h2>
+          <div class="texts">
+            <p><a href="#">Bijouterie</a></p>
+            <p><a href="#">Montres</a></p>
+            <p><a href="#">Lunettes</a></p>
+            <p><a href="#">Écharpes</a></p>
+            <p><a href="#">Ceintures</a></p>
+          </div>
+          <a href="#" class="link-more">
+            Voir plus
+            <i class="bx bx-right-arrow-alt"></i>
+          </a>
+        </div>
+
+        <!-- Bannière promotionnelle -->
+        <div class="banner__box banner__box--promo">
+          <div class="banner-text">
+            <span>Sale 20% off</span>
+            <p>Nouveautés Chaussures</p>
+            <a href="#">
+              Shop Now
+              <i class="bx bx-right-arrow-alt"></i>
+            </a>
+          </div>
+          <div class="banner__image">
+            <img
+              src="asset/images/banner/bannerS2.png"
+              alt="Banner promotion"
+            />
+          </div>
+        </div>
+      </div>
+
+      <!-- Section Droite (65%) - Grille de produits -->
+      <div class="sect-right">
+        <div class="container__card">
+          <!-- Card 1 -->
+          <div class="card" data-category="nouveautes" data-gallery='["asset/images/Escarpin1.png", "asset/images/Escarpin 3.png", "asset/images/sandalle.png", "asset/images/balerines3.png"]'>
+            <div class="card__icons">
+              <a href="#" class="icon__link"><i class="bx bx-cart"></i></a>
+              <a href="#" class="icon__link"><i class="bx bx-show"></i></a>
+              <a href="#" class="icon__link"><i class="bx bx-heart"></i></a>
+            </div>
+            <div class="card__status">Hot</div>
+            <div class="product__card-image">
+              <img
+                src="asset/images/Sac_Main1.png"
+                alt="Sac à main GUCCI"
+                class="card__image"
+              />
+            </div>
+            <div class="content">
+              <span class="brand">GUCCI</span>
+              <a href="#" class="description">
+                <p>Sac à Main Élégant Collection Premium 2026</p>
+              </a>
+              <div class="stars">
+                <i class="bx bxs-star"></i>
+                <i class="bx bxs-star"></i>
+                <i class="bx bxs-star"></i>
+                <i class="bx bxs-star"></i>
+                <i class="bx bxs-star-half"></i>
+              </div>
+              <div class="card__price">
+                <p class="old__price">12.000 FCFA</p>
+                <p class="new__price"><span>8.000</span> FCFA</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="card" data-category="featured" data-gallery='["asset/images/wallet.png", "asset/images/wallet1.png", "asset/images/wallet2.png", "asset/images/wallet3.png"]'>
+            <div class="card__icons">
+              <a href="#" class="icon__link"><i class="bx bx-cart"></i></a>
+              <a href="#" class="icon__link"><i class="bx bx-show"></i></a>
+              <a href="#" class="icon__link"><i class="bx bx-heart"></i></a>
+            </div>
+            <div class="card__status new">Trending</div>
+            <div class="product__card-image">
+              <img
+                src="asset/images/wallet.png"
+                alt="Escarpins"
+                class="card__image"
+              />
+            </div>
+            <div class="content">
+              <span class="brand">channel</span>
+              <a href="#" class="description">
+                <p>Portefeuille passe-par-tout</p>
+              </a>
+              <div class="stars">
+                <i class="bx bxs-star"></i>
+                <i class="bx bxs-star"></i>
+                <i class="bx bxs-star"></i>
+                <i class="bx bxs-star"></i>
+                <i class="bx bx-star"></i>
+              </div>
+              <div class="card__price">
+                <p class="old__price">15.000 FCFA</p>
+                <p class="new__price"><span>10.000</span> FCFA</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="card" data-category="top-sellers"data-gallery='["asset/images/ballerine5.jpg", "asset/images/Escarpin 3.png", "asset/images/sandalle.png", "asset/images/balerines3.png"]'>
+            <div class="card__icons">
+              <a href="#" class="icon__link"><i class="bx bx-cart"></i></a>
+              <a href="#" class="icon__link"><i class="bx bx-show"></i></a>
+              <a href="#" class="icon__link"><i class="bx bx-heart"></i></a>
+            </div>
+            <div class="card__status sale">Sale</div>
+            <div class="product__card-image">
+              <img
+                src="asset/images/ballerine5.jpg"
+                alt="Ballerines"
+                class="card__image"
+              />
+            </div>
+            <div class="content">
+              <span class="brand">CHANEL</span>
+              <a href="#" class="description">
+                <p>Ballerines Confortables Style Classique</p>
+              </a>
+              <div class="stars">
+                <i class="bx bxs-star"></i>
+                <i class="bx bxs-star"></i>
+                <i class="bx bxs-star"></i>
+                <i class="bx bxs-star"></i>
+                <i class="bx bxs-star"></i>
+              </div>
+              <div class="card__price">
+                <p class="old__price">9.000 FCFA</p>
+                <p class="new__price"><span>6.000</span> FCFA</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="card" data-category="nouveautes" data-gallery='["asset/images/Sac_Main1.png", "asset/images/Escarpin 3.png", "asset/images/sandalle.png", "asset/images/balerines3.png"]'>
+            <div class="card__icons">
+              <a href="#" class="icon__link"><i class="bx bx-cart"></i></a>
+              <a href="#" class="icon__link"><i class="bx bx-show"></i></a>
+              <a href="#" class="icon__link"><i class="bx bx-heart"></i></a>
+            </div>
+            <div class="product__card-image">
+              <img
+                src="asset/images/Sac_Main1.png"
+                alt="Sac à dos"
+                class="card__image"
+              />
+            </div>
+            <div class="content">
+              <span class="brand">LOUIS VUITTON</span>
+              <a href="#" class="description">
+                <p>Sac à Dos Urbain Moderne Collection 2026</p>
+              </a>
+              <div class="stars">
+                <i class="bx bxs-star"></i>
+                <i class="bx bxs-star"></i>
+                <i class="bx bxs-star"></i>
+                <i class="bx bxs-star"></i>
+                <i class="bx bx-star"></i>
+              </div>
+              <div class="card__price">
+                <p class="old__price">20.000 FCFA</p>
+                <p class="new__price"><span>16.000</span> FCFA</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 5 -->
+          <div class="card" data-category="featured" data-gallery='["asset/images/Escarpin1.png", "asset/images/Escarpin 3.png", "asset/images/sandalle.png", "asset/images/balerines3.png"]'>
+            <div class="card__icons">
+              <a href="#" class="icon__link"><i class="bx bx-cart"></i></a>
+              <a href="#" class="icon__link"><i class="bx bx-show"></i></a>
+              <a href="#" class="icon__link"><i class="bx bx-heart"></i></a>
+            </div>
+            <div class="card__status new">Trending</div>
+            <div class="product__card-image">
+              <img
+                src="asset/images/Escarpin1.png"
+                alt="Escarpins"
+                class="card__image"
+              />
+            </div>
+            <div class="content">
+              <span class="brand">PRADA</span>
+              <a href="#" class="description">
+                <p>Escarpins Rouge Élégants Talon Haut</p>
+              </a>
+              <div class="stars">
+                <i class="bx bxs-star"></i>
+                <i class="bx bxs-star"></i>
+                <i class="bx bxs-star"></i>
+                <i class="bx bxs-star"></i>
+                <i class="bx bx-star"></i>
+              </div>
+              <div class="card__price">
+                <p class="old__price">15.000 FCFA</p>
+                <p class="new__price"><span>10.000</span> FCFA</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 6 -->
+          <div class="card" data-category="top-sellers"data-gallery='["asset/images/Escarpin1.png", "asset/images/Escarpin 3.png", "asset/images/sandalle.png", "asset/images/balerines3.png"]'>
+            <div class="card__icons">
+              <a href="#" class="icon__link"><i class="bx bx-cart"></i></a>
+              <a href="#" class="icon__link"><i class="bx bx-show"></i></a>
+              <a href="#" class="icon__link"><i class="bx bx-heart"></i></a>
+            </div>
+            <div class="product__card-image">
+              <img
+                src="asset/images/Escarpin1.png"
+                alt="Escarpins"
+                class="card__image"
+              />
+            </div>
+            <div class="content">
+              <span class="brand">PRADA</span>
+              <a href="#" class="description">
+                <p>Escarpins Rouge Élégants Talon Haut</p>
+              </a>
+              <div class="stars">
+                <i class="bx bxs-star"></i>
+                <i class="bx bxs-star"></i>
+                <i class="bx bxs-star"></i>
+                <i class="bx bxs-star"></i>
+                <i class="bx bx-star"></i>
+              </div>
+              <div class="card__price">
+                <p class="old__price">15.000 FCFA</p>
+                <p class="new__price"><span>10.000</span> FCFA</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PRODUCT SLIDER SECTION ===== -->
+    <section class="product-slider" id="product-slider">
+      <div class="product-slider__container">
+        <!-- Swiper Wrapper -->
+        <div class="swiper product-slider__swiper">
+          <div class="swiper-wrapper">
+            <!-- Slide 1 -->
+            <div class="swiper-slide product-slider__slide">
+              <div class="slide__content">
+                <div class="slide__text-wrapper">
+                  <span class="slide__label">Collections 2025</span>
+                  <h2 class="slide__title">
+                    Découvrez notre nouvelle collection exclusive de sacs
+                    premium
+                  </h2>
+                  <p class="slide__description">
+                    Élégance et modernité se rencontrent dans notre sélection
+                    raffinée
+                  </p>
+                  <div class="slide__pricing">
+                    <p class="pricing__original">28.500 FCFA</p>
+                    <p class="pricing__current">
+                      <span class="pricing__amount">15.000 FCFA</span>
+                    </p>
+                  </div>
+                  <a href="#" class="slide__cta btn btn--primary">
+                    Acheter maintenant
+                    <i class="bx bx-right-arrow-alt"></i>
+                  </a>
+                </div>
+
+                <div class="slide__image-wrapper">
+                  <img
+                    src="asset/images/bg2.jpg"
+                    alt="Collection 2025 - Sac Premium"
+                    class="slide__image"
+                  />
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="swiper-slide product-slider__slide">
+              <div class="slide__content">
+                <div class="slide__text-wrapper">
+                  <span class="slide__label">Nouveautés</span>
+                  <h2 class="slide__title">
+                    Escarpins élégants pour toutes occasions
+                  </h2>
+                  <p class="slide__description">
+                    Confort et style réunis dans nos derniers modèles
+                  </p>
+                  <div class="slide__pricing">
+                    <p class="pricing__original">22.000 FCFA</p>
+                    <p class="pricing__current">
+                      <span class="pricing__amount">12.500FCFA</span>
+                    </p>
+                  </div>
+                  <a href="#" class="slide__cta btn btn--primary">
+                    Acheter maintenant
+                    <i class="bx bx-right-arrow-alt"></i>
+                  </a>
+                </div>
+
+                <div class="slide__image-wrapper">
+                  <img
+                    src="asset/images/Escarpin1.png"
+                    alt="Nouveautés - Escarpins"
+                    class="slide__image"
+                  />
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="swiper-slide product-slider__slide">
+              <div class="slide__content">
+                <div class="slide__text-wrapper">
+                  <span class="slide__label">Tendances</span>
+                  <h2 class="slide__title">
+                    Ballerines confortables pour un style décontracté
+                  </h2>
+                  <p class="slide__description">
+                    La parfaite alliance entre confort et élégance
+                  </p>
+                  <div class="slide__pricing">
+                    <p class="pricing__original">18.000 FCFA</p>
+                    <p class="pricing__current">
+                      <span class="pricing__amount">9.500FCFA</span>
+                    </p>
+                  </div>
+                  <a href="#" class="slide__cta btn btn--primary">
+                    Acheter maintenant
+                    <i class="bx bx-right-arrow-alt"></i>
+                  </a>
+                </div>
+
+                <div class="slide__image-wrapper">
+                  <img
+                    src="asset/images/balerines3.png"
+                    alt="Tendances - Ballerines"
+                    class="slide__image"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Navigation Controls -->
+          <div
+            class="swiper-button-prev product-slider__button product-slider__button--prev"
+          ></div>
+          <div
+            class="swiper-button-next product-slider__button product-slider__button--next"
+          ></div>
+
+          <!-- Pagination -->
+          <div class="swiper-pagination product-slider__pagination"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FEATURED PRODUCTS SECTION ===== -->
+    <section class="featured-products" id="featured-products">
+      <div class="product__header">
+        <h1 class="heading"><span>New </span> Arrivals</h1>
+        <div class="nav__product-head">
+          <a href="#" class="product2__link">Voir toutes les offres</a>
+        </div>
+      </div>
+      <!-- Slider Carousel -->
+      <div class="swiper swiper-card">
+        <div class="swiper-wrapper">
+          <!-- Card 1 -->
+          <div class="swiper-slide">
+            <div class="card" data-category="nouveautes" data-gallery='["asset/images/Escarpin1.png", "asset/images/Escarpin 3.png", "asset/images/sandalle.png", "asset/images/balerines3.png"]'>
+              <div class="card__icons">
+                <a href="#" class="icon__link"><i class="bx bx-show"></i></a>
+                <a href="#" class="icon__link"><i class="bx bx-heart"></i></a>
+              </div>
+
+              <div class="card-down">
+                <a href="#" class="icon__link" title="Ajouter au panier">
+                  <i class="bx bx-cart"></i>
+                  <span>Ajouter au panier</span>
+                </a>
+              </div>
+
+              <div class="card__status">Hot</div>
+
+              <div class="product__card-image">
+                <img
+                  src="asset/images/pop_img/ballerine1.jpg"
+                  alt="Ballerines rouges"
+                  class="card__image"
+                />
+              </div>
+
+              <div class="content">
+                <span class="brand">GUCCI</span>
+                <a href="#" class="description">
+                  <p>Ballerines Rouges Élégantes 2026</p>
+                </a>
+                <div class="stars">
+                  <i class="bx bxs-star"></i>
+                  <i class="bx bxs-star"></i>
+                  <i class="bx bxs-star"></i>
+                  <i class="bx bxs-star"></i>
+                  <i class="bx bxs-star-half"></i>
+                  <span class="rating__count">(15 avis)</span>
+                </div>
+                <div class="card__price">
+                  <p class="old__price">14.000 FCFA</p>
+                  <p class="new__price"><span>9.500</span> FCFA</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="swiper-slide">
+            <div class="card" data-category="featured"data-gallery='["asset/images/Escarpin1.png", "asset/images/Escarpin 3.png", "asset/images/sandalle.png", "asset/images/balerines3.png"]'>
+              <div class="card__icons">
+                <a href="#" class="icon__link"><i class="bx bx-show"></i></a>
+                <a href="#" class="icon__link"><i class="bx bx-heart"></i></a>
+              </div>
+
+              <div class="card-down">
+                <a href="#" class="icon__link" title="Ajouter au panier">
+                  <i class="bx bx-cart"></i>
+                  <span>Ajouter au panier</span>
+                </a>
+              </div>
+
+              <div class="card__status new">New</div>
+
+              <div class="product__card-image">
+                <img
+                  src="asset/images/pop_img/ballerine2.jpg"
+                  alt="Ballerines noires"
+                  class="card__image"
+                />
+              </div>
+
+              <div class="content">
+                <span class="brand">PRADA</span>
+                <a href="#" class="description">
+                  <p>Ballerines Noires Classiques</p>
+                </a>
+                <div class="stars">
+                  <i class="bx bxs-star"></i>
+                  <i class="bx bxs-star"></i>
+                  <i class="bx bxs-star"></i>
+                  <i class="bx bxs-star"></i>
+                  <i class="bx bx-star"></i>
+                  <span class="rating__count">(12 avis)</span>
+                </div>
+                <div class="card__price">
+                  <p class="old__price">16.000 FCFA</p>
+                  <p class="new__price"><span>11.000</span> FCFA</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="swiper-slide">
+            <div class="card" data-category="top-sellers"data-gallery='["asset/images/Escarpin1.png", "asset/images/Escarpin 3.png", "asset/images/sandalle.png", "asset/images/balerines3.png"]'>
+              <div class="card__icons">
+                <a href="#" class="icon__link"><i class="bx bx-show"></i></a>
+                <a href="#" class="icon__link"><i class="bx bx-heart"></i></a>
+              </div>
+
+              <div class="card-down">
+                <a href="#" class="icon__link" title="Ajouter au panier">
+                  <i class="bx bx-cart"></i>
+                  <span>Ajouter au panier</span>
+                </a>
+              </div>
+
+              <div class="card__status sale">Sale</div>
+
+              <div class="product__card-image">
+                <img
+                  src="asset/images/pop_img/ballerine3.jpg"
+                  alt="Ballerines blanches"
+                  class="card__image"
+                />
+              </div>
+
+              <div class="content">
+                <span class="brand">CHANEL</span>
+                <a href="#" class="description">
+                  <p>Ballerines Blanches Élégantes</p>
+                </a>
+                <div class="stars">
+                  <i class="bx bxs-star"></i>
+                  <i class="bx bxs-star"></i>
+                  <i class="bx bxs-star"></i>
+                  <i class="bx bxs-star"></i>
+                  <i class="bx bxs-star"></i>
+                  <span class="rating__count">(18 avis)</span>
+                </div>
+                <div class="card__price">
+                  <p class="old__price">18.000 FCFA</p>
+                  <p class="new__price"><span>12.500</span> FCFA</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="swiper-slide">
+            <div class="card" data-category="top-sellers"data-gallery='["asset/images/Escarpin1.png", "asset/images/Escarpin 3.png", "asset/images/sandalle.png", "asset/images/balerines3.png"]'>
+              <div class="card__icons">
+                <a href="#" class="icon__link"><i class="bx bx-show"></i></a>
+                <a href="#" class="icon__link"><i class="bx bx-heart"></i></a>
+              </div>
+
+              <div class="card-down">
+                <a href="#" class="icon__link" title="Ajouter au panier">
+                  <i class="bx bx-cart"></i>
+                  <span>Ajouter au panier</span>
+                </a>
+              </div>
+
+              <div class="card__status sale">Sale</div>
+
+              <div class="product__card-image">
+                <img
+                  src="asset/images/banner/bannerS1.png"
+                  alt="Sac bandoulière"
+                  class="card__image"
+                />
+              </div>
+
+              <div class="content">
+                <span class="brand">LOUIS VUITTON</span>
+                <a href="#" class="description">
+                  <p>Sac Bandoulière Moderne 2026</p>
+                </a>
+                <div class="stars">
+                  <i class="bx bxs-star"></i>
+                  <i class="bx bxs-star"></i>
+                  <i class="bx bxs-star"></i>
+                  <i class="bx bxs-star"></i>
+                  <i class="bx bxs-star-half"></i>
+                  <span class="rating__count">(22 avis)</span>
+                </div>
+                <div class="card__price">
+                  <p class="old__price">25.000 FCFA</p>
+                  <p class="new__price"><span>18.500</span> FCFA</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 5 -->
+          <div class="swiper-slide">
+            <div class="card" data-category="top-sellers"data-gallery='["asset/images/Escarpin1.png", "asset/images/Escarpin 3.png", "asset/images/sandalle.png", "asset/images/balerines3.png"]'>
+              <div class="card__icons">
+                <a href="#" class="icon__link"><i class="bx bx-show"></i></a>
+                <a href="#" class="icon__link"><i class="bx bx-heart"></i></a>
+              </div>
+
+              <div class="card-down">
+                <a href="#" class="icon__link" title="Ajouter au panier">
+                  <i class="bx bx-cart"></i>
+                  <span>Ajouter au panier</span>
+                </a>
+              </div>
+
+              <div class="card__status new">Trending</div>
+
+              <div class="product__card-image">
+                <img
+                  src="asset/images/banner/bannerS2.png"
+                  alt="Escarpins élégants"
+                  class="card__image"
+                />
+              </div>
+
+              <div class="content">
+                <span class="brand">DIOR</span>
+                <a href="#" class="description">
+                  <p>Escarpins Talon Haut Premium</p>
+                </a>
+                <div class="stars">
+                  <i class="bx bxs-star"></i>
+                  <i class="bx bxs-star"></i>
+                  <i class="bx bxs-star"></i>
+                  <i class="bx bxs-star"></i>
+                  <i class="bx bxs-star"></i>
+                  <span class="rating__count">(30 avis)</span>
+                </div>
+                <div class="card__price">
+                  <p class="old__price">28.000 FCFA</p>
+                  <p class="new__price"><span>21.000</span> FCFA</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Filter Tabs -->
+      <div class="featured-products__tabs">
+        <button
+          class="tabs__button tabs__button--active"
+          data-filter="discount"
+        >
+          Discount Products
+        </button>
+        <button class="tabs__button" data-filter="featured">
+          Featured Products
+        </button>
+        <button class="tabs__button" data-filter="selling">
+          Best Selling Products
+        </button>
+      </div>
+
+      <!-- Products Grid -->
+      <div class="featured-products__grid">
+        <!-- Product Item 1 -->
+        <article class="product-item" data-category="discount">
+          <div class="product-item__image-wrapper">
+            <img
+              src="asset/images/pop_img/ballerine1.jpg"
+              alt="Ballerines rouges"
+              class="product-item__image"
+            />
+            <div class="product-item__content">
+              <span class="product-item__category">Chaussures</span>
+              <h3 class="product-item__title">Ballerines Rouges Élégantes</h3>
+
+              <div class="product-item__rating">
+                <div class="rating__stars">
+                  <i class="bx bxs-star"></i>
+                  <i class="bx bxs-star"></i>
+                  <i class="bx bxs-star"></i>
+                  <i class="bx bxs-star"></i>
+                  <i class="bx bxs-star"></i>
+                </div>
+                <span class="rating__count">(12 avis)</span>
+              </div>
+
+              <p class="product-item__price">
+                <span class="price__amount">9.500</span> FCFA
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product Item 2 -->
+        <article class="product-item" data-category="featured">
+          <div class="product-item__image-wrapper">
+            <img
+              src="asset/images/pop_img/ballerine2.jpg"
+              alt="Ballerines noires"
+              class="product-item__image"
+            />
+            <div class="product-item__content">
+              <span class="product-item__category">Chaussures</span>
+              <h3 class="product-item__title">Ballerines Noires Classiques</h3>
+
+              <div class="product-item__rating">
+                <div class="rating__stars">
+                  <i class="bx bxs-star"></i>
+                  <i class="bx bxs-star"></i>
+                  <i class="bx bxs-star"></i>
+                  <i class="bx bxs-star"></i>
+                  <i class="bx bxs-star-half"></i>
+                </div>
+                <span class="rating__count">(8 avis)</span>
+              </div>
+
+              <p class="product-item__price">
+                <span class="price__amount">11.000</span> FCFA
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product Item 3 -->
+        <article class="product-item" data-category="selling">
+          <div class="product-item__image-wrapper">
+            <img
+              src="asset/images/pop_img/ballerine3.jpg"
+              alt="Ballerines blanches"
+              class="product-item__image"
+            />
+            <div class="product-item__content">
+              <span class="product-item__category">Chaussures</span>
+              <h3 class="product-item__title">
+                Ballerines Blanches Confortables
+              </h3>
+
+              <div class="product-item__rating">
+                <div class="rating__stars">
+                  <i class="bx bxs-star"></i>
+                  <i class="bx bxs-star"></i>
+                  <i class="bx bxs-star"></i>
+                  <i class="bx bxs-star"></i>
+                  <i class="bx bxs-star"></i>
+                </div>
+                <span class="rating__count">(20 avis)</span>
+              </div>
+
+              <p class="product-item__price">
+                <span class="price__amount">12.500</span> FCFA
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product Item 4 -->
+        <article class="product-item" data-category="discount">
+          <div class="product-item__image-wrapper">
+            <img
+              src="asset/images/banner/bannerS1.png"
+              alt="Sac bandoulière"
+              class="product-item__image"
+            />
+            <div class="product-item__content">
+              <span class="product-item__category">Sacs</span>
+              <h3 class="product-item__title">Sac Bandoulière Moderne</h3>
+
+              <div class="product-item__rating">
+                <div class="rating__stars">
+                  <i class="bx bxs-star"></i>
+                  <i class="bx bxs-star"></i>
+                  <i class="bx bxs-star"></i>
+                  <i class="bx bxs-star"></i>
+                  <i class="bx bx-star"></i>
+                </div>
+                <span class="rating__count">(15 avis)</span>
+              </div>
+
+              <p class="product-item__price">
+                <span class="price__amount">18.500</span> FCFA
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product Item 5 -->
+        <article class="product-item" data-category="featured">
+          <div class="product-item__image-wrapper">
+            <img
+              src="asset/images/banner/bannerS2.png"
+              alt="Escarpins élégants"
+              class="product-item__image"
+            />
+            <div class="product-item__content">
+              <span class="product-item__category">Chaussures</span>
+              <h3 class="product-item__title">Escarpins Talon Haut Premium</h3>
+
+              <div class="product-item__rating">
+                <div class="rating__stars">
+                  <i class="bx bxs-star"></i>
+                  <i class="bx bxs-star"></i>
+                  <i class="bx bxs-star"></i>
+                  <i class="bx bxs-star"></i>
+                  <i class="bx bxs-star"></i>
+                </div>
+                <span class="rating__count">(25 avis)</span>
+              </div>
+
+              <p class="product-item__price">
+                <span class="price__amount">21.000</span> FCFA
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product Item 6 -->
+        <article class="product-item" data-category="selling">
+          <div class="product-item__image-wrapper">
+            <img
+              src="asset/images/Sac_Main1.png"
+              alt="Sac à main rouge"
+              class="product-item__image"
+            />
+            <div class="product-item__content">
+              <span class="product-item__category">Sacs</span>
+              <h3 class="product-item__title">Sac à Main Rouge Élégant</h3>
+
+              <div class="product-item__rating">
+                <div class="rating__stars">
+                  <i class="bx bxs-star"></i>
+                  <i class="bx bxs-star"></i>
+                  <i class="bx bxs-star"></i>
+                  <i class="bx bxs-star"></i>
+                  <i class="bx bxs-star-half"></i>
+                </div>
+                <span class="rating__count">(18 avis)</span>
+              </div>
+
+              <p class="product-item__price">
+                <span class="price__amount">15.000</span> FCFA
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product Item 7 -->
+        <article class="product-item" data-category="discount">
+          <div class="product-item__image-wrapper">
+            <img
+              src="asset/images/Escarpin1.png"
+              alt="Escarpins rouges"
+              class="product-item__image"
+            />
+            <div class="product-item__content">
+              <span class="product-item__category">Chaussures</span>
+              <h3 class="product-item__title">Escarpins Rouges Classiques</h3>
+
+              <div class="product-item__rating">
+                <div class="rating__stars">
+                  <i class="bx bxs-star"></i>
+                  <i class="bx bxs-star"></i>
+                  <i class="bx bxs-star"></i>
+                  <i class="bx bxs-star"></i>
+                  <i class="bx bx-star"></i>
+                </div>
+                <span class="rating__count">(10 avis)</span>
+              </div>
+
+              <p class="product-item__price">
+                <span class="price__amount">10.500</span> FCFA
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product Item 8 -->
+        <article class="product-item" data-category="featured">
+          <div class="product-item__image-wrapper">
+            <img
+              src="asset/images/balerines3.png"
+              alt="Ballerines marron"
+              class="product-item__image"
+            />
+            <div class="product-item__content">
+              <span class="product-item__category">Chaussures</span>
+              <h3 class="product-item__title">Ballerines Marron Confort</h3>
+
+              <div class="product-item__rating">
+                <div class="rating__stars">
+                  <i class="bx bxs-star"></i>
+                  <i class="bx bxs-star"></i>
+                  <i class="bx bxs-star"></i>
+                  <i class="bx bxs-star"></i>
+                  <i class="bx bxs-star"></i>
+                </div>
+                <span class="rating__count">(22 avis)</span>
+              </div>
+
+              <p class="product-item__price">
+                <span class="price__amount">8.500</span> FCFA
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product Item 9 -->
+        <article class="product-item" data-category="featured">
+          <div class="product-item__image-wrapper">
+            <img
+              src="asset/images/ballerine5.jpg"
+              alt="Ballerines beiges"
+              class="product-item__image"
+            />
+            <div class="product-item__content">
+              <span class="product-item__category">Chaussures</span>
+              <h3 class="product-item__title">Ballerines Beiges Tendance</h3>
+
+              <div class="product-item__rating">
+                <div class="rating__stars">
+                  <i class="bx bxs-star"></i>
+                  <i class="bx bxs-star"></i>
+                  <i class="bx bxs-star"></i>
+                  <i class="bx bxs-star"></i>
+                  <i class="bx bxs-star"></i>
+                </div>
+                <span class="rating__count">(14 avis)</span>
+              </div>
+
+              <p class="product-item__price">
+                <span class="price__amount">9.000</span> FCFA
+              </p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+    
+<!-- LATEST ARTICLES SECTION -->
+<section class="latest-articles" id="latest-articles">
+  <div class="section-header">
+    <div class="section-header__content">
+      <h2 class="section-title">Latest News & <br>Articles</h2>
+    </div>
+    <div class="section-header__action">
+      <a href="#" class="btn btn--outline">
+        Voir le blog
+        <i class="bx bx-right-arrow-alt"></i>
+      </a>
+    </div>
+  </div>
+
+  <!-- Swiper Container -->
+  <div class="articles-swiper swiper">
+    <div class="swiper-wrapper">
+      <!-- Article 1 -->
+      <div class="swiper-slide">
+        <article class="article-card">
+          <div class="article-card__image-wrapper">
+            <img 
+              src="asset/images/articles/Article1.jpg" 
+              alt="Modern Art  Ceramics" 
+              class="article-card__image"
+            />
+            
+          </div>
+          
+          <div class="article-card__content">
+            <h3 class="article-card__title">Modern Art Clay Ceramics</h3>
+            
+            <div class="article-card__meta">
+             <div class="article-card__category">
+              <i class='bx bx-purchase-tag'></i>
+              <span>Art & Design</span>
+            </div>
+            </div>
+            
+            <p class="article-card__excerpt">
+              Découvrez les tendances modernes du design d'intérieur.
+            </p>
+            
+            <div class="article-card__footer">
+              <a href="#" class="article-card__link">
+                Lire l'article
+                <i class="bx bx-right-arrow-alt"></i>
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Article 2 -->
+      <div class="swiper-slide">
+        <article class="article-card">
+          <div class="article-card__image-wrapper">
+            <img 
+              src="asset/images/blog/ceramics.jpg" 
+              alt="Céramique Moderne" 
+              class="article-card__image"
+            />
+           
+          </div>
+          
+          <div class="article-card__content">
+            <h3 class="article-card__title">Les Tendances Mode 2024</h3>
+            
+            <div class="article-card__meta">
+               <div class="article-card__category">
+              <i class='bx bx-purchase-tag'></i>
+              <span>Mode & Style</span>
+            </div>
+            </div>
+            
+            <p class="article-card__excerpt">
+              Découvrez les dernières tendances mode pour cette saison et comment les intégrer dans votre garde-robe.
+            </p>
+            
+            <div class="article-card__footer">
+              <a href="#" class="article-card__link">
+                Lire l'article
+                <i class="bx bx-right-arrow-alt"></i>
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Article 3 -->
+      <div class="swiper-slide">
+        <article class="article-card">
+          <div class="article-card__image-wrapper">
+            <img 
+              src="asset/images/articles/Article2.jpg" 
+              alt="Conseils Stylisme" 
+              class="article-card__image"
+            />
+           
+          </div>
+          
+          <div class="article-card__content">
+            <h3 class="article-card__title"> Choisir Son Sac Parfait</h3>
+            
+            <div class="article-card__meta">
+             <div class="article-card__category">
+              <i class='bx bx-purchase-tag'></i>
+              <span>Conseils</span>
+            </div>
+            </div>
+            
+            <p class="article-card__excerpt">
+              Guide complet pour choisir le sac idéal selon votre morphologie, votre style et vos besoins quotidiens.
+            </p>
+            
+            <div class="article-card__footer">
+              <a href="#" class="article-card__link">
+                Lire l'article
+                <i class="bx bx-right-arrow-alt"></i>
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Article 4 -->
+      <div class="swiper-slide">
+        <article class="article-card">
+          <div class="article-card__image-wrapper">
+            <img 
+              src="asset/images/blog/ceramics.jpg" 
+              alt="Entretien Chaussures" 
+              class="article-card__image"
+            />
+            
+          </div>
+          
+          <div class="article-card__content">
+            <h3 class="article-card__title">Entretien des Chaussures </h3>
+            
+            <div class="article-card__meta">
+            <div class="article-card__category">
+              <i class='bx bx-purchase-tag'></i>
+              <span>Entretien</span>
+            </div>
+            </div>
+            
+            <p class="article-card__excerpt">
+              Apprenez les techniques professionnelles pour préserver la beauté de vos chaussures en cuir.
+            </p>
+            
+            <div class="article-card__footer">
+              <a href="#" class="article-card__link">
+                Lire l'article
+                <i class="bx bx-right-arrow-alt"></i>
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Article 5 -->
+      <div class="swiper-slide">
+        <article class="article-card">
+          <div class="article-card__image-wrapper">
+            <img 
+              src="asset/images/blog/ceramics.jpg" 
+              alt="Bijoux Tendance" 
+              class="article-card__image"
+            />
+            
+          </div>
+          
+          <div class="article-card__content">
+            <h3 class="article-card__title">Les Bijoux de la Saison</h3>
+            
+            <div class="article-card__meta">
+              <div class="article-card__category">
+              <i class='bx bx-purchase-tag'></i>
+              <span>Bijoux</span>
+            </div>
+            </div>
+            
+            <p class="article-card__excerpt">
+              Découvrez cette saison. Pièces incontournables et conseils d'association.
+            </p>
+            
+            <div class="article-card__footer">
+              <a href="#" class="article-card__link">
+                Lire l'article
+                <i class="bx bx-right-arrow-alt"></i>
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Article 6 -->
+      <div class="swiper-slide">
+        <article class="article-card">
+          <div class="article-card__image-wrapper">
+            <img 
+              src="asset/images/blog/ceramics.jpg" 
+              alt="Style Élégant" 
+              class="article-card__image"
+            />
+            
+          </div>
+          
+          <div class="article-card__content">
+            <h3 class="article-card__title">L'Élégance au Quotidien</h3>
+            
+            <div class="article-card__meta">
+              <div class="article-card__category">
+              <i class='bx bx-purchase-tag'></i>
+              <span>Style</span>
+            </div>
+          
+            </div>
+            
+            <p class="article-card__excerpt">
+              Comment être élégante au quotidien sans effort. Conseils pratiques pour un style raffiné et authentique.
+            </p>
+            
+            <div class="article-card__footer">
+              <a href="#" class="article-card__link">
+                Lire l'article
+                <i class="bx bx-right-arrow-alt"></i>
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+
+
+    
+    <!-- ===== PAGINATION AJOUTÉE ===== -->
+    <div class="swiper-pagination articles-swiper__pagination"></div>
+  </div>
+</section>
+    <!-- ===== NEWSLETTER SECTION ===== -->
+    <section class="newsletter" id="newsletter">
+      <div class="newsletter__container">
+        <div class="newsletter__card">
+          <!-- Newsletter Content -->
+         
+            <div class="newsletter__text">
+              <span class="newsletter__label">Sale 20% off all store</span>
+              <h2 class="newsletter__title">Abonnez-vous <br> à notre Newsletter</h2>
+              <p class="newsletter__description">
+                Recevez les dernières offres et nouveautés directement dans
+                votre boîte mail
+              </p>
+            </div>
+
+            <!-- Newsletter Form -->
+            <form class="newsletter__form" action="#" method="post">
+              <div class="newsletter__input-wrapper">
+                <input
+                  type="email"
+                  id="newsletter-email"
+                  name="email"
+                  class="newsletter__input"
+                  placeholder="Entrez votre adresse email"
+                  required
+                  aria-label="Adresse email pour la newsletter"
+                />
+                <button type="submit" class="newsletter__button">
+                  <i class="bx bx-envelope"></i>
+                  S'abonner
+                </button>
+              </div>
+              <p class="newsletter__privacy">
+                <i class="bx bx-lock-alt"></i>
+                Vos données sont protégées et ne seront jamais partagées
+              </p>
+            </form>
+        
+        
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== POPUP-PRODUCT DETAIL ===== -->
+    <div class="product-popup" id="product-popup">
+      <div class="product-popup__overlay"></div>
+
+      <div class="product-popup__content">
+        <!-- Bouton de fermeture -->
+        <button class="popup__close" id="popup-close">
+          <i class="bx bx-x"></i>
+        </button>
+
+        <div class="product-detail__container">
+          <!-- Product Gallery Section -->
+          <div class="product-detail__gallery">
+            <!-- Thumbnail Images -->
+            <div class="gallery__thumbnails">
+              <img
+                src="asset/images/pop_img/ballerine1.jpg"
+                alt="Ballerines vue 1"
+                class="thumbnail small-img"
+              />
+              <img
+                src="asset/images/pop_img/ballerine3.jpg"
+                alt="Ballerines vue 2"
+                class="thumbnail small-img"
+              />
+              <img
+                src="asset/images/pop_img/bellerine4.jpg"
+                alt="Ballerines vue 3"
+                class="thumbnail small-img"
+              />
+              <img
+                src="asset/images/ballerine5.jpg"
+                alt="Ballerines vue 4"
+                class="thumbnail small-img"
+              />
+            </div>
+
+            <!-- Main Image -->
+            <div class="gallery__main" id="MainImg">
+              <img
+                src="asset/images/balerines3.png"
+                alt="Ballerines Confortables"
+                class="main-image"
+                id="popup-main-image"
+              />
+            </div>
+          </div>
+
+          <!-- Product Information Section -->
+          <div class="product-detail__info">
+            <div class="product-info__content">
+              <!-- Product Category -->
+              <span class="product__category" id="popup-category"
+                >Chaussures & Style</span
+              >
+
+              <!-- Product Title -->
+              <h1 class="product__title" id="popup-title">
+                Ballerines Confortables Style Classique
+              </h1>
+
+              <!-- Product Status & Rating -->
+              <div class="product__status-rating">
+                <a href="#" class="product__stock">En stock</a>
+
+                <div class="product__rating">
+                  <div class="rating__stars" id="popup-stars">
+                    <i class="bx bxs-star"></i>
+                    <i class="bx bxs-star"></i>
+                    <i class="bx bxs-star"></i>
+                    <i class="bx bxs-star"></i>
+                    <i class="bx bxs-star-half"></i>
+                  </div>
+                  <span class="rating__count">(36 avis)</span>
+                </div>
+              </div>
+
+              <!-- Product Description -->
+              <p class="product__description" id="popup-description">
+                Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+                Aliquam, eveniet nihil a eaque debitis, repellendus dolore ex
+                consectetur adipisicing elit.
+              </p>
+
+              <!-- Product Price -->
+              <div class="product__price">
+                <p class="price--old" id="popup-old-price">9.000 FCFA</p>
+                <p class="price--new" id="popup-new-price">
+                  <span>6.000</span> FCFA
+                </p>
+              </div>
+
+              <!-- Product Size Options -->
+              <div class="product__options">
+                <h3 class="options__title">Options Disponibles</h3>
+                <div class="options__list">
+                  <a href="#" class="option__item">XS</a>
+                  <a href="#" class="option__item">S</a>
+                  <a href="#" class="option__item">M</a>
+                  <a href="#" class="option__item">L</a>
+                  <a href="#" class="option__item">XL</a>
+                  <a href="#" class="option__item">XXL</a>
+                </div>
+              </div>
+
+              <!-- Product Quantity & Add to Cart -->
+              <div class="product__actions">
+                <h3 class="quantity-selector__title">Quantité</h3>
+                <div class="quantity-selector">
+                  <div class="quantity-selector__controls">
+                    <button class="quantity-btn quantity-btn--minus">
+                      <i class="bx bx-minus"></i>
+                    </button>
+                    <input
+                      type="number"
+                      value="1"
+                      min="1"
+                      class="quantity-input"
+                      readonly
+                    />
+                    <button class="quantity-btn quantity-btn--plus">
+                      <i class="bx bx-plus"></i>
+                    </button>
+                    <button class="btn btn--add-to-cart">
+                      <i class="bx bx-cart"></i>
+                      Ajouter au panier
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Buy Now Button -->
+              <button class="btn btn--buy-now">
+                <i class="bx bx-shopping-bag"></i>
+                Acheter Maintenant
+              </button>
+
+              <!-- Product Meta Info -->
+              <div class="product__meta">
+                <div class="meta__item">
+                  <span class="meta__label">SKU:</span>
+                  <span class="meta__value">BAL-2026-001</span>
+                </div>
+                <div class="meta__item">
+                  <span class="meta__label">Catégorie:</span>
+                  <span class="meta__value">Chaussures, Ballerines</span>
+                </div>
+                <div class="meta__item">
+                  <span class="meta__label">Tags:</span>
+                  <span class="meta__value">Confort, Style, Classique</span>
+                </div>
+              </div>
+
+              <!-- Share Product -->
+              <div class="product__share">
+                <h3 class="share__title">Partager:</h3>
+                <div class="share__links">
+                  <a
+                    href="#"
+                    class="share__link"
+                    aria-label="Partager sur Facebook"
+                  >
+                    <i class="bx bxl-facebook"></i>
+                  </a>
+                  <a
+                    href="#"
+                    class="share__link"
+                    aria-label="Partager sur Twitter"
+                  >
+                    <i class="bx bxl-twitter"></i>
+                  </a>
+                  <a
+                    href="#"
+                    class="share__link"
+                    aria-label="Partager sur Pinterest"
+                  >
+                    <i class="bx bxl-pinterest"></i>
+                  </a>
+                  <a
+                    href="#"
+                    class="share__link"
+                    aria-label="Partager sur WhatsApp"
+                  >
+                    <i class="bx bxl-whatsapp"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- ===== POPUP-PRODUCT DETAIL END ===== -->
+
+    <!-- ===== FOOTER START===== -->
+
+    <footer class="footer" id="footer">
+      <div class="footer__container">
+        <!-- Footer Main Content -->
+        <div class="footer__main">
+          <!-- Company Info -->
+          <div class="footer__section footer__section--brand">
+            <a href="#" class="footer__logo"> Caprice <span>Boutique</span> </a>
+            <p class="footer__description">
+              Votre destination mode pour des accessoires tendance et de
+              qualité. Découvrez nos collections exclusives de sacs, chaussures
+              et bijoux.
+            </p>
+            <div class="footer__social">
+              <a
+                href="https://facebook.com"
+                class="footer__social-link"
+                aria-label="Facebook"
+                target="_blank"
+                rel="noopener"
+              >
+                <i class="bx bxl-facebook"></i>
+              </a>
+              <a
+                href="https://twitter.com"
+                class="footer__social-link"
+                aria-label="Twitter"
+                target="_blank"
+                rel="noopener"
+              >
+                <i class="bx bxl-twitter"></i>
+              </a>
+              <a
+                href="https://instagram.com"
+                class="footer__social-link"
+                aria-label="Instagram"
+                target="_blank"
+                rel="noopener"
+              >
+                <i class="bx bxl-instagram-alt"></i>
+              </a>
+              <a
+                href="https://linkedin.com"
+                class="footer__social-link"
+                aria-label="LinkedIn"
+                target="_blank"
+                rel="noopener"
+              >
+                <i class="bx bxl-linkedin"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Quick Links -->
+          <div class="footer__section">
+            <h3 class="footer__title">Mon Compte</h3>
+            <ul class="footer__links">
+              <li><a href="#" class="footer__link">Suivre les commandes</a></li>
+              <li><a href="#" class="footer__link">Livraison</a></li>
+              <li><a href="#" class="footer__link">Liste de souhaits</a></li>
+              <li><a href="#" class="footer__link">Mon compte</a></li>
+              <li>
+                <a href="#" class="footer__link">Historique des commandes</a>
+              </li>
+              <li><a href="#" class="footer__link">Retours</a></li>
+            </ul>
+          </div>
+
+          <!-- Information Links -->
+          <div class="footer__section">
+            <h3 class="footer__title">Informations</h3>
+            <ul class="footer__links">
+              <li><a href="#" class="footer__link">Notre histoire</a></li>
+              <li><a href="#" class="footer__link">Carrières</a></li>
+              <li>
+                <a href="#" class="footer__link"
+                  >Politique de confidentialité</a
+                >
+              </li>
+              <li><a href="#" class="footer__link">Conditions générales</a></li>
+              <li><a href="#" class="footer__link">Dernières actualités</a></li>
+              <li><a href="#" class="footer__link">Nous contacter</a></li>
+            </ul>
+          </div>
+
+          <!-- Contact Info -->
+          <div class="footer__section">
+            <h3 class="footer__title">Contactez-nous</h3>
+            <p class="footer__contact-intro">Des questions ? Appelez-nous</p>
+            <ul class="footer__links footer__links--contact">
+              <li>
+                <a
+                  href="tel:+2250102030506"
+                  class="footer__link footer__link--phone"
+                >
+                  <i class="bx bx-phone"></i>
+                  +225 01 02 03 05 06
+                </a>
+              </li>
+              <li>
+                <a
+                  href="mailto:contact@capriceboutique.com"
+                  class="footer__link"
+                >
+                <i class='bx bx-mail-send'></i>
+                  contact@capriceboutique.com
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://maps.google.com"
+                  class="footer__link"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  <i class="bx bx-map"></i>
+                  Université UJLOG, Daloa, Côte d'Ivoire
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="footer__bottom">
+          <p class="footer__copyright">
+            &copy; 2024 <strong>Caprice Boutique</strong>. Tous droits réservés.
+          </p>
+          <div class="footer__payment">
+            <span class="footer__payment-text">Paiements acceptés :</span>
+            <i class="bx bxl-visa"></i>
+            <i class="bx bxl-mastercard"></i>
+            <i class="bx bxl-paypal"></i>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!-- ===== FOOTER END===== -->
+
+    <!-- ===== SCRIPTS ===== -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="asset/js/index.js"></script>
+  </body>
+</html>

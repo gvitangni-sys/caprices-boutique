@@ -1,0 +1,218 @@
+/* ===== BASE STYLES ===== */
+*,
+::before,
+::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --body-font: "Arial", sans-serif;
+  --first-color: #3974e2;
+  --primary-color: #e74c3c;
+  --text-dark: #333;
+  --text-gray: #666;
+  --border-color: #eee;
+  --bg-light: #f5f5f5;
+  --white: #fff;
+  --black: #000;
+}
+
+body {
+  margin: 0;
+  font-family: var(--body-font);
+  background: var(--white);
+  color: var(--text-dark);
+}
+
+/* ===== PROFILE CONTAINER ===== */
+.profile-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ===== PROFILE SIDEBAR ===== */
+.profile-sidebar {
+  background: var(--white);
+  padding: 12px 24px;
+  margin: 20px;
+  width: 280px;
+  box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px,
+    rgba(0, 0, 0, 0.3) 0px 30px 60px -30px;
+}
+
+.profile-navigation {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.nav-link {
+  display: block;
+  padding: 12px;
+  color: var(--text-gray);
+  text-decoration: none;
+  font-size: 15px;
+}
+
+.nav-link:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+.nav-link.active {
+  width: 250px;
+  background: #56a7e4d3;
+  color: var(--first-color);
+}
+
+/* ===== PROFILE MAIN CONTENT ===== */
+.profile-main-content {
+  padding-top: 5rem;
+  margin: 10px auto;
+}
+
+/* ===== USER PROFILE ===== */
+.user-profile {
+  background: var(--white);
+  padding: 10px;
+  box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px,
+    rgba(0, 0, 0, 0.3) 0px 30px 60px -30px;
+}
+
+/* ===== USER HEADER ===== */
+.user-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 7rem;
+}
+
+/* ===== USER AVATAR ===== */
+.user-avatar {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  position: relative;
+}
+
+.avatar-image {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.avatar-input {
+  display: none;
+}
+
+.avatar-upload-btn {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  bottom: 5px;
+  left: 70px;
+  width: 35px;
+  height: 35px;
+  background: var(--first-color);
+  color: var(--white);
+  border-radius: 50%;
+  border: 1px solid var(--white);
+  cursor: pointer;
+  font-size: 18px;
+  transition: 0.4s ease;
+}
+
+.avatar-upload-btn:hover {
+  background: var(--text-dark);
+}
+
+/* ===== USER INFO ===== */
+
+.user-welcome {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin-bottom: 8px;
+}
+
+.user-notifications {
+  font-size: 14px;
+  color: var(--text-gray);
+}
+
+.notification-count {
+  color: var(--first-color);
+  font-size: 13px;
+}
+
+/* ===== LOGOUT BUTTON ===== */
+.btn-logout {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 20px;
+  border: 2px solid var(--border-color);
+  color: var(--text-dark);
+  text-decoration: none;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.4s ease-in-out;
+}
+
+.btn-logout:hover {
+  background: var(--first-color);
+  color: var(--white);
+  border: none;
+}
+
+.btn-logout i {
+  font-size: 20px;
+}
+
+/* ===== USER STATS ===== */
+.user-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+/* ===== STAT CARD ===== */
+.stat-card {
+  position: relative;
+  text-align: center;
+  padding: 10px 20px;
+  border: 1px solid var(--border-color);
+  background: var(--white);
+}
+
+.stat-icon {
+  font-size: 70px;
+  color: var(--text-dark);
+  display: block;
+  margin-bottom: 15px;
+}
+
+.stat-title {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text-dark);
+  margin-bottom: 10px;
+}
+
+.stat-count {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  top: 25px;
+  right: 30px;
+  background: var(--first-color);
+  color: var(--white);
+  font-size: 16px;
+  border-radius: 50%;
+}
